@@ -1,6 +1,6 @@
 # Hi there, I'm Paolo (xMrOxy) 👋
 
-Software Developer based in **Italy** 🇮🇹, passionate about building clean, practical applications across mobile, web, and automation.
+**Systems & Network Security** student based in **Italy** 🇮🇹, passionate about cybersecurity, networking, and building clean, practical software across mobile, web, and automation.
 
 ---
 
@@ -9,13 +9,15 @@ Software Developer based in **Italy** 🇮🇹, passionate about building clean,
 
 ---
 
-### 🛠️ Tech Stack
+### 🛠️ Tech Stack & Interests
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+- 🔐 **Focus:** Systems & Network Security, Linux, Networking & Software Development
 
 ---
 
