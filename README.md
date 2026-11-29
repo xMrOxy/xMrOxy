@@ -26,8 +26,3 @@
   <img src="https://github-readme-stats.vercel.app/api?username=xMrOxy&show_icons=true&theme=tokyonight&hide_border=true" alt="xMrOxy GitHub stats" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xMrOxy&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
 </p>
-
----
-
-### 📫 Connect with me
-- **X (Twitter):** [@xMrOxy](https://x.com/xMrOxy)
